@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>الهوية البصرية — أرخصها</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/tokens.css"><link rel="stylesheet" href="assets/css/components.css"><link rel="stylesheet" href="assets/css/pages.css">
+</head>
+<body>
+<header class="site-header"><div class="container header-in">
+  <a class="logo" href="index.html"><span class="logo-mark" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2H2v10l9.3 9.3a1 1 0 0 0 1.4 0l8.6-8.6a1 1 0 0 0 0-1.4Z"/><circle cx="7" cy="7" r="1.6" fill="currentColor"/></svg></span><span>أرخصها<small>الهوية البصرية</small></span></a>
+  <nav class="main-nav" aria-label="التنقل الرئيسي"><a href="index.html">الرئيسية</a><a href="product.html">المنتجات</a><a href="store.html">المحلات</a><a href="compare.html">المقارنة</a><a href="design-system.html" aria-current="page">الهوية البصرية</a></nav>
+  <button class="icon-btn" data-theme-toggle aria-label="تبديل المظهر الفاتح والغامق">◐</button>
+</div></header>
+
+<main class="container section">
+  <h1>الهوية البصرية — أرخصها</h1>
+  <p class="muted">بترولي عميق للثقة والتقنية، وكهرماني بطاقة السعر للعروض. كل القيم دي متغيرات CSS في <code>assets/css/tokens.css</code>، والمكوّنات في <code>components.css</code>. جرّب زر تبديل المظهر فوق عشان تشوف الغامق.</p>
+
+  <h2 style="margin-top:var(--sp-6)">الألوان</h2>
+  <div class="swatch-grid">
+    <div class="swatch"><i style="background:#074F57"></i><div><strong>أساسي — بترولي</strong><code>#074F57 · --brand-700</code></div></div>
+    <div class="swatch"><i style="background:#0E8590"></i><div><strong>أساسي فاتح</strong><code>#0E8590 · --brand-500</code></div></div>
+    <div class="swatch"><i style="background:#F59E0B"></i><div><strong>ثانوي — كهرماني</strong><code>#F59E0B · --accent-500</code></div></div>
+    <div class="swatch"><i style="background:#15803D"></i><div><strong>نجاح / أرخص سعر</strong><code>#15803D · --success</code></div></div>
+    <div class="swatch"><i style="background:#B45309"></i><div><strong>تحذير</strong><code>#B45309 · --warning</code></div></div>
+    <div class="swatch"><i style="background:#B91C1C"></i><div><strong>خطر / فرق سعر</strong><code>#B91C1C · --danger</code></div></div>
+    <div class="swatch"><i style="background:#F3F7F8"></i><div><strong>خلفية فاتحة</strong><code>#F3F7F8 · --bg</code></div></div>
+    <div class="swatch"><i style="background:#0A1518"></i><div><strong>خلفية غامقة</strong><code>#0A1518 · --bg (dark)</code></div></div>
+  </div>
+
+  <h2 style="margin-top:var(--sp-6)">الخط وسلّم الأحجام</h2>
+  <div class="card" style="padding:var(--sp-5)">
+    <p class="muted" style="margin-top:0">الخط: <strong>Cairo</strong> (بديله Tajawal ثم خطوط النظام). الأرقام tabular عشان الأسعار ما تتهزش.</p>
+    <p style="font-size:var(--fs-4xl);font-weight:800;margin:0">عنوان كبير 40 — قارن قبل ما تشتري</p>
+    <p style="font-size:var(--fs-3xl);font-weight:800;margin:0">عنوان 32 — أرخص العروض النهاردة</p>
+    <p style="font-size:var(--fs-2xl);font-weight:700;margin:0">عنوان قسم 24 — مقارنة العروض</p>
+    <p style="font-size:var(--fs-lg);margin:0">نص بارز 18 — نفس المنتج بأسعار مختلفة</p>
+    <p style="font-size:var(--fs-base);margin:0">نص أساسي 16 — دوّر وقارن بين المحلات في مصر</p>
+    <p class="small muted" style="margin:0">نص صغير 14 — آخر تحديث للأسعار النهاردة</p>
+  </div>
+
+  <h2 style="margin-top:var(--sp-6)">المسافات</h2>
+  <div class="card" style="padding:var(--sp-5)">
+    <p class="muted" style="margin-top:0">سلّم على أساس 4 بكسل: <span class="num">4 · 8 · 12 · 16 · 24 · 32 · 48 · 64</span> — متغيرات <code>--sp-1</code> لحد <code>--sp-8</code>. أقل هدف لمس 44 بكسل.</p>
+    <div style="display:flex;align-items:end;gap:var(--sp-3)" aria-hidden="true">
+      <i style="width:4px;height:24px;background:var(--brand-500)"></i><i style="width:8px;height:24px;background:var(--brand-500)"></i>
+      <i style="width:12px;height:24px;background:var(--brand-500)"></i><i style="width:16px;height:24px;background:var(--brand-500)"></i>
+      <i style="width:24px;height:24px;background:var(--accent-500)"></i><i style="width:32px;height:24px;background:var(--accent-500)"></i>
+      <i style="width:48px;height:24px;background:var(--accent-500)"></i>
+    </div>
+  </div>
+
+  <h2 style="margin-top:var(--sp-6)">الأزرار وحالاتها</h2>
+  <div class="card demo-row">
+    <button class="btn btn-primary">أساسي — روح للمتجر</button>
+    <button class="btn btn-accent">ثانوي — دوّر وقارن</button>
+    <button class="btn btn-outline">محدد — ضيف للمقارنة</button>
+    <button class="btn btn-ghost">هادئ — قارن سعره</button>
+    <button class="btn" disabled>معطّل — غير متوفر</button>
+  </div>
+  <p class="small muted">الهوفر: تعتيم/تفتيح اللون ورفعة بسيطة 1 بكسل. التركيز بالكيبورد: إطار واضح. الحركة بتتلغي مع إعداد تقليل الحركة في الجهاز.</p>
+
+  <h2 style="margin-top:var(--sp-6)">شارات وتنبيهات</h2>
+  <div class="card demo-row">
+    <span class="badge badge-best">أرخص سعر</span>
+    <span class="badge badge-deal">وفّر 1,850 جنيه</span>
+    <span class="badge badge-warn">باقي قطعتين</span>
+    <span class="badge badge-soft">موبايلات</span>
+  </div>
+  <div class="alert alert-success" style="margin-top:var(--sp-3)">نجاح: لقيت لك سعر أقل بـ 451 جنيه من اللي كنت هتدفعه.</div>
+  <div class="alert alert-warn" style="margin-top:var(--sp-3)">تحذير: اتأكد من الضمان والسعر النهائي شامل الشحن قبل الدفع.</div>
+</main>
+
+<footer class="site-footer"><div class="container"><strong>أرخصها</strong>
+<p class="small">HTML + CSS خالص، بدون أي مكتبة مدفوعة. الشاشات: <a href="index.html">الرئيسية</a> · <a href="product.html">المنتج</a> · <a href="store.html">المحل</a> · <a href="compare.html">المقارنة</a></p></div></footer>
+
+<nav class="bottom-nav" aria-label="تنقل الموبايل">
+  <a href="index.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m3 11 9-8 9 8v9a2 2 0 0 1-2 2h-4v-7h-6v7H5a2 2 0 0 1-2-2Z"/></svg>الرئيسية</a>
+  <a href="product.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="7" y="2" width="10" height="20" rx="2"/></svg>منتج</a>
+  <a href="store.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 7 5 3h14l1 4M4 7v13h16V7M4 7h16M9 20v-6h6v6"/></svg>محل</a>
+  <a href="compare.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3v18M5 7l-3 6a3.5 3.5 0 0 0 6 0L5 7Zm14 0-3 6a3.5 3.5 0 0 0 6 0l-3-6ZM5 7h14"/></svg>قارن</a>
+</nav>
+<script src="assets/js/app.js"></script>
+</body></html>
