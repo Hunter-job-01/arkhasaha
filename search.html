@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>البحث — أرخصها</title>
+<meta name="description" content="ابحث وقارن أسعار الإلكترونيات بين متاجر مصر">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/tokens.css">
+<link rel="stylesheet" href="assets/css/components.css">
+<link rel="stylesheet" href="assets/css/pages.css">
+</head>
+<body>
+<div class="demo-banner" role="note">نسخة تجريبية — الأسعار والبيانات للعرض فقط، مش أسعار حقيقية</div>
+<header class="site-header"><div class="container header-in">
+<a class="logo" href="index.html"><span class="logo-mark" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2H2v10l9.3 9.3a1 1 0 0 0 1.4 0l8.6-8.6a1 1 0 0 0 0-1.4Z"/><circle cx="7" cy="7" r="1.6" fill="currentColor"/></svg></span><span>أرخصها<small>قارن قبل ما تشتري</small></span></a>
+<nav class="main-nav" aria-label="التنقل الرئيسي"><a href="index.html">الرئيسية</a><a href="search.html" aria-current="page">البحث</a><a href="deals.html">العروض</a><a href="compare.html">المقارنة</a><a href="favorites.html">المفضلة</a><a href="store.html">المحلات</a><a href="design-system.html">الهوية البصرية</a></nav>
+<button class="icon-btn" data-theme-toggle aria-label="تبديل المظهر الفاتح والغامق">◐</button>
+</div></header>
+<main class="container">
+<nav class="breadcrumb" aria-label="مسار التنقل"><a href="index.html">الرئيسية</a> ← <span aria-current="page">البحث</span></nav>
+<h1>دوّر وقارن</h1>
+<form class="search" role="search" action="search.html">
+<label class="small" for="q" hidden>ابحث عن منتج</label>
+<input id="q" name="q" type="search" value="سامسونج" placeholder="مثال: آيفون 15، SSD 1 تيرا، رام 16 جيجا…" autocomplete="off">
+<button class="btn btn-accent" type="submit">دوّر</button></form>
+<div class="chip-row" role="group" aria-label="تصنيفات" style="margin-top:var(--sp-4)">
+<button class="chip" aria-pressed="true">الكل</button><button class="chip" aria-pressed="false">موبايلات</button><button class="chip" aria-pressed="false">لابتوبات</button><button class="chip" aria-pressed="false">قطع غيار</button><button class="chip" aria-pressed="false">اكسسوارات</button></div>
+<div class="results-bar"><p class="muted" role="status">لقينا <strong class="num">128</strong> منتج (رقم تجريبي للعرض)</p>
+<label class="sort-label">رتّب حسب
+<select class="select" name="sort"><option>الأرخص أولًا</option><option>الأغلى أولًا</option><option>الأحدث</option><option>أكبر خصم</option></select></label></div>
+<section class="grid grid-products" aria-label="نتائج البحث">
+<article class="card product-card"><div class="product-thumb"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="7" y="2" width="10" height="20" rx="2"/><path d="M11 18h2"/></svg></div><span class="badge badge-best">أرخص سعر</span><h3><a href="product.html">سامسونج جالاكسي A55</a></h3><p class="small muted card-desc">256 جيجا، رام 8، شاشة 6.6 بوصة</p>
+<div class="foot"><div><span class="small muted">أرخص سعر عند متجر النور</span><br> <span class="price"><span class="num">16,499</span> <span class="cur">جنيه</span></span></div>
+<button class="fav-btn" aria-pressed="false" aria-label="أضف سامسونج جالاكسي A55 للمفضلة">♡</button></div>
+<a class="btn btn-primary btn-sm btn-block" href="product.html">قارن الأسعار</a></article><article class="card product-card"><div class="product-thumb"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="7" y="2" width="10" height="20" rx="2"/><path d="M11 18h2"/></svg></div><h3><a href="product.html">سامسونج جالاكسي A35</a></h3><p class="small muted card-desc">128 جيجا، رام 8، كاميرا 50 ميجا</p>
+<div class="foot"><div><span class="small muted">أرخص سعر عند الرحمة</span><br> <span class="price"><span class="num">13,999</span> <span class="cur">جنيه</span></span></div>
+<button class="fav-btn" aria-pressed="false" aria-label="أضف سامسونج جالاكسي A35 للمفضلة">♡</button></div>
+<a class="btn btn-primary btn-sm btn-block" href="product.html">قارن الأسعار</a></article><article class="card product-card"><div class="product-thumb"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="7" y="2" width="10" height="20" rx="2"/><path d="M11 18h2"/></svg></div><span class="badge badge-deal">نزل سعره</span><h3><a href="product.html">سامسونج جالاكسي S24</a></h3><p class="small muted card-desc">256 جيجا، رام 8، معالج فلاجشيب</p>
+<div class="foot"><div><span class="small muted">أرخص سعر عند تك ستور</span><br><span class="price-old"><span class="num">42,000</span> جنيه</span> <span class="price"><span class="num">38,750</span> <span class="cur">جنيه</span></span></div>
+<button class="fav-btn" aria-pressed="false" aria-label="أضف سامسونج جالاكسي S24 للمفضلة">♡</button></div>
+<a class="btn btn-primary btn-sm btn-block" href="product.html">قارن الأسعار</a></article><article class="card product-card"><div class="product-thumb is-placeholder" role="img" aria-label="لا توجد صورة للمنتج"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="9" cy="10" r="1.6"/><path d="m4 18 5-5 3 3 3-3 5 5"/></svg><span>مفيش صورة لسه</span></div><h3><a href="product.html">منتج من غير صورة ولا وصف</a></h3>
+<div class="foot"><div><span class="small muted">أرخص سعر عند متجر النور</span><br> <span class="price"><span class="num">9,250</span> <span class="cur">جنيه</span></span></div>
+<button class="fav-btn" aria-pressed="false" aria-label="أضف منتج من غير صورة ولا وصف للمفضلة">♡</button></div>
+<a class="btn btn-primary btn-sm btn-block" href="product.html">قارن الأسعار</a></article>
+</section>
+<div class="empty card" style="margin-top:var(--sp-5)"><h2>مفيش نتائج؟</h2><p>جرّب كلمة أقصر، أو شيل الفلاتر. مثال: اكتب «A55» بدل الاسم كله.</p><a class="btn btn-outline" href="deals.html">شوف العروض</a></div>
+</main>
+<footer class="site-footer"><div class="container footer-grid">
+<div><strong>أرخصها</strong><p class="small">منصة مقارنة أسعار إلكترونيات في مصر. الأسعار المعروضة في هذه النسخة أمثلة توضيحية للتصميم.</p></div>
+<nav aria-label="أقسام"><strong>الأقسام</strong><p class="small"><a href="search.html">البحث</a><br><a href="deals.html">العروض</a><br><a href="compare.html">المقارنة</a><br><a href="favorites.html">المفضلة</a></p></nav>
+<nav aria-label="عن المنصة"><strong>عن المنصة</strong><p class="small"><a href="store.html">المحلات</a><br><a href="design-system.html">الهوية البصرية</a><br><a href="index.html">الرئيسية</a></p></nav>
+</div></footer>
+<nav class="bottom-nav" aria-label="تنقل الموبايل"><a href="index.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m3 11 9-8 9 8v9a2 2 0 0 1-2 2h-4v-7h-6v7H5a2 2 0 0 1-2-2Z"/></svg>الرئيسية</a><a href="search.html" aria-current="page"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/></svg>بحث</a><a href="deals.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2H2v10l9.3 9.3a1 1 0 0 0 1.4 0l8.6-8.6a1 1 0 0 0 0-1.4Z"/><circle cx="7" cy="7" r="1.6"/></svg>عروض</a><a href="compare.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3v18M5 7l-3 6a3.5 3.5 0 0 0 6 0L5 7Zm14 0-3 6a3.5 3.5 0 0 0 6 0l-3-6ZM5 7h14"/></svg>قارن</a><a href="favorites.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 14c1.5-1.5 3-3.2 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.8 0-3 .5-4.5 2-1.5-1.5-2.7-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4 3 5.5l7 7Z"/></svg>مفضلة</a></nav>
+<script src="assets/js/app.js"></script>
+</body>
+</html>
