@@ -67,5 +67,5 @@
 .swatch{border:1px solid var(--border);border-radius:var(--r-md);overflow:hidden;background:var(--surface)}
 .swatch i{display:block;height:4rem}
 .swatch div{padding:var(--sp-3);font-size:var(--fs-sm)}
-.swatch code{direction:ltr;display:block;color:var(--text-2)}
+.swatch code{direction:ltr;unicode-bidi:isolate;white-space:nowrap;display:block;color:var(--text-2);font-size:var(--fs-xs)}
 .demo-row{display:flex;gap:var(--sp-3);flex-wrap:wrap;align-items:center;padding:var(--sp-4)}
